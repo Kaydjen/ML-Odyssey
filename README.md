@@ -2,8 +2,6 @@
 
 ![ML-Odyssey](assets/banner.svg)
 
----
-
 ## Rhapsody I
 
 | Name | Topic | Details |
@@ -16,8 +14,6 @@
 | [PCA](PCA.ipynb) | Dimensionality Reduction | 2D → 1D (8 pts, covariance) |
 | [SOM](SOM.ipynb) | Self-Organizing Maps | 2D synthetic (5 pts, 3×3 grid) |
 | [SOM Iris](SOM_isis.ipynb) | Self-Organizing Maps | Iris 4D (150 pts, 7×7 grid) |
-
----
 
 ![NOSTOS — The Homecoming](assets/banner-nostos.svg)
 
