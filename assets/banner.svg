@@ -6,8 +6,16 @@
     <stop offset="56%" stop-color="#08090c"/>
     <stop offset="100%" stop-color="#040507"/>
   </radialGradient>
+  <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#8a929e" stop-opacity="0"/>
+    <stop offset="22%" stop-color="#8a929e" stop-opacity="0.20"/>
+    <stop offset="50%" stop-color="#8a929e" stop-opacity="0.30"/>
+    <stop offset="78%" stop-color="#8a929e" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#8a929e" stop-opacity="0"/>
+  </linearGradient>
 </defs>
 <rect width="1200" height="300" fill="url(#bgGrad)"/>
-<text x="600" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="56" font-weight="500" letter-spacing="4" fill="#dde2ea">Machine Learning Odyssey</text>
-<text x="600" y="210" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="400" letter-spacing="4" fill="#8a929e" fill-opacity="0.82">By Kaydjen</text>
+<text x="601.75" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="50" font-weight="600" letter-spacing="3.5" fill="#eef2f7">Machine Learning Odyssey</text>
+<rect x="450" y="168" width="300" height="1" fill="url(#divGrad)"/>
+<text x="603.75" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" letter-spacing="7.5" fill="#8a929e" fill-opacity="0.72">BY KAYDJEN</text>
 </svg>
