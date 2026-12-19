@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">Machine Learning Odyssey by Kaydjen</title>
+<defs>
+  <radialGradient id="bgGrad" cx="50%" cy="50%" r="74%">
+    <stop offset="0%" stop-color="#0d0f13"/>
+    <stop offset="56%" stop-color="#08090c"/>
+    <stop offset="100%" stop-color="#040507"/>
+  </radialGradient>
+</defs>
+<rect width="1200" height="300" fill="url(#bgGrad)"/>
+<text x="600" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="56" font-weight="500" letter-spacing="4" fill="#dde2ea">Machine Learning Odyssey</text>
+<text x="600" y="210" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="400" letter-spacing="4" fill="#8a929e" fill-opacity="0.82">By Kaydjen</text>
+</svg>
